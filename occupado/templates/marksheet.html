@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block content %}
+
+
+
+
+<!--Start about Area-->
+<section class="feature-area section-gap" id="services">
+    <div class="container">
+        <div class="row d-felx justify-content-center">
+            <div class="menu-content pb-70 col-lg-8">
+                <div class="title text-center">
+                    <h1 class="mb-10">Marksheet</h1>
+                       
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="row">
+                <div class="col-12">
+                    <form method="post">
+                        {% csrf_token %}
+                        <label >Sub1</label>
+                        <input type="text" name="sub1" class="form-control">
+                        <label >Sub2</label>
+                        <input type="text" name="sub2" class="form-control">
+                        <label >Sub3</label>
+                        <input type="text" name="sub3" class="form-control">
+                        <label >Sub4</label>
+                        <input type="text" name="sub4" class="form-control">
+                        <label >Sub5</label>
+                        <input type="text" name="sub5" class="form-control">
+                        <button type="submit" >value="Submit" </button><br>
+                        <label>Total</label>
+
+                        <input type="text" value="{{total}}" class="form-control"><br>
+                        <label>Percentage</label>
+
+                        <input type="text" value="{{percentage}}" class="form-control"><br>
+                        <label>Division</label>
+                       
+                    </form>
+                </div>

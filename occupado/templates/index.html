@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>{{title}}</title>
+        <style>
+            .main{
+                width:1000px;
+                background-color:red;
+                color:white;
+                padding:20px;
+                font-size:20px;
+            }
+
+        </style>
+
+
+    </head>
+    <body>
+        {%for n in clist%}
+        <div>{{forloop.first}}{{n}}</div>
+       {% endfor %}
+       <table border="1" cellpadding="10">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Course</th>
+        </tr>
+
+        {%for d in student_details%}
+
+        <tr>
+            <td>{{d.name}}</td>
+             <td>{{d.Age}}</td>
+              <td>{{d.course}}</td>
+        </tr>  
+        {% endfor %}    
+    </table>
+    {% if number|lenght > 0 %}
+        {%for n in number%}
+            {% if n > 20%}
+
+             <div>{{n}}</div>
+            {% endif%}
+
+        {%endfor%}
+    {% else %}
+      No data found
+    {% endif%}
+
+
+
+       
+    </body>
+</html>    
